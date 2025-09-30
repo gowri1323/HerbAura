@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "recipe-placeholder",
+      "description": "A placeholder image for a generated recipe",
+      "imageUrl": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoZWFsdGh5JTIwZm9vZHxlbnwwfHx8fDE3NTkxNTIxNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "ar-scanner-placeholder",
+      "description": "A placeholder image showing an AR scanner view on a phone",
+      "imageUrl": "https://images.unsplash.com/photo-1543525469-65b61cc2bc06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwaG9uZSUyMGNhbWVyYXxlbnwwfHx8fDE3NTkwOTQwNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phone camera"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "A placeholder for a user's avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTkxMDU0Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "A placeholder for another user's avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1592621385612-4d7129426394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc1OTE3MTY1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "A placeholder for a third user's avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1583195763986-0231686dcd43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTkxNzE5NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "badge-placeholder",
+      "description": "A placeholder image for a reward badge",
+      "imageUrl": "https://images.unsplash.com/photo-1620764840976-a6752f359c46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnb2xkJTIwbWVkYWx8ZW58MHx8fHwxNzU5MTg0MzM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold medal"
+    },
+    {
+      "id": "allowed-food",
+      "description": "Image of fresh vegetables considered 'allowed'",
+      "imageUrl": "https://images.unsplash.com/photo-1568158958563-c13c713d69f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmcmVzaCUyMHZlZ2V0YWJsZXN8ZW58MHx8fHwxNzU5MTczMjQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh vegetables"
+    },
+    {
+      "id": "moderation-food",
+      "description": "Image of nuts and seeds for 'moderation'",
+      "imageUrl": "https://images.unsplash.com/photo-1705796561683-501cf4c57d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxudXRzJTIwc2VlZHN8ZW58MHx8fHwxNzU5MTk4OTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nuts seeds"
+    },
+    {
+      "id": "avoid-food",
+      "description": "Image of processed food to 'avoid'",
+      "imageUrl": "https://images.unsplash.com/photo-1626379801357-537572de4ad6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxqdW5rJTIwZm9vZHxlbnwwfHx8fDE3NTkxNzg0MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "junk food"
+    }
+  ]
 }
