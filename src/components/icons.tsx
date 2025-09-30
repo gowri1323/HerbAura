@@ -2,47 +2,54 @@ import type { SVGProps } from 'react';
 
 export const HerbAuraLogo = (props: SVGProps<SVGSVGElement>) => (
     <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 110 110"
-    fill="none"
-    {...props}
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 200 200"
+      {...props}
     >
-    <path
-        d="M55 102.5C79.8267 102.5 100 82.3267 100 57.5C100 32.6733 79.8267 12.5 55 12.5C30.1733 12.5 10 32.6733 10 57.5C10 82.3267 30.1733 102.5 55 102.5Z"
-        stroke="hsl(var(--primary))"
-        strokeWidth="5"
-        strokeMiterlimit="10"
-    />
-    <path
-        d="M36.25 57.5C36.25 47.25 44.5 39 54.75 39C65 39 73.25 47.25 73.25 57.5C73.25 67.75 65 76 54.75 76C44.5 76 36.25 67.75 36.25 57.5Z"
-        stroke="hsl(var(--primary))"
-        strokeWidth="5"
-        strokeMiterlimit="10"
-    />
-    <path
-        d="M55 39V12.5"
-        stroke="hsl(var(--primary))"
-        strokeWidth="5"
-        strokeMiterlimit="10"
-    />
-    <path
-        d="M55 102.5V76"
-        stroke="hsl(var(--primary))"
-        strokeWidth="5"
-        strokeMiterlimit="10"
-    />
-    <path
-        d="M36.25 57.5H10"
-        stroke="hsl(var(--primary))"
-        strokeWidth="5"
-        strokeMiterlimit="10"
-    />
-    <path
-        d="M100 57.5H73.25"
-        stroke="hsl(var(--primary))"
-        strokeWidth="5"
-        strokeMiterlimit="10"
-    />
+      <defs>
+        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="50%" style={{ stopColor: 'hsl(var(--primary))' }} />
+          <stop offset="50%" style={{ stopColor: 'hsl(var(--accent))' }} />
+        </linearGradient>
+      </defs>
+
+      {/* <!-- Outer Circle --> */}
+      <circle cx="100" cy="100" r="85" fill="none" stroke="hsl(var(--primary))" strokeWidth="10" />
+
+      {/* <!-- Abstract Figure --> */}
+      <path 
+        d="M100, 45 a12,12 0 1,1 0,0.01z" 
+        fill="hsl(var(--primary))" 
+      />
+      <path 
+        d="M100 55 C 70 80, 70 120, 100 155" 
+        fill="none" 
+        stroke="hsl(var(--primary))" 
+        strokeWidth="20"
+        strokeLinecap="round"
+      />
+      <path 
+        d="M100 55 C 130 80, 130 120, 100 155" 
+        fill="none" 
+        stroke="#32a852"
+        strokeWidth="20"
+        strokeLinecap="round"
+      />
+      
+      {/* <!-- Leaves --> */}
+      <g fill="#32a852">
+        {/* <!-- Left Side --> */}
+        <circle cx="78" cy="70" r="6" />
+        <circle cx="65" cy="85" r="6" />
+        <circle cx="72" cy="100" r="6" />
+        <circle cx="60" cy="115" r="6" />
+
+        {/* <!-- Right Side --> */}
+        <circle cx="122" cy="70" r="6" />
+        <circle cx="135" cy="85" r="6" />
+        <circle cx="128" cy="100" r="6" />
+        <circle cx="140" cy="115" r="6" />
+      </g>
     </svg>
 );
 
