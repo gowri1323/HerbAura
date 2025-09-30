@@ -1,28 +1,49 @@
 import type { SVGProps } from 'react';
 
 export const HerbAuraLogo = (props: SVGProps<SVGSVGElement>) => (
-  <svg
-    width="100"
-    height="100"
-    viewBox="0 0 100 100"
-    fill="none"
+    <svg
     xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 110 110"
+    fill="none"
     {...props}
-  >
-    <circle cx="50" cy="50" r="48" stroke="hsl(var(--primary))" strokeWidth="4" />
+    >
     <path
-      d="M50 22C43.3726 22 38 27.3726 38 34C38 40.6274 43.3726 46 50 46C56.6274 46 62 40.6274 62 34C62 27.3726 56.6274 22 50 22Z"
-      fill="hsl(var(--primary))"
+        d="M55 102.5C79.8267 102.5 100 82.3267 100 57.5C100 32.6733 79.8267 12.5 55 12.5C30.1733 12.5 10 32.6733 10 57.5C10 82.3267 30.1733 102.5 55 102.5Z"
+        stroke="hsl(var(--primary))"
+        strokeWidth="5"
+        strokeMiterlimit="10"
     />
     <path
-      d="M68 58C68 52.4772 63.5228 48 58 48H42C36.4772 48 32 52.4772 32 58V78H44V62C44 60.8954 44.8954 60 46 60H54C55.1046 60 56 60.8954 56 62V78H68V58Z"
-      fill="hsl(var(--primary))"
+        d="M36.25 57.5C36.25 47.25 44.5 39 54.75 39C65 39 73.25 47.25 73.25 57.5C73.25 67.75 65 76 54.75 76C44.5 76 36.25 67.75 36.25 57.5Z"
+        stroke="hsl(var(--primary))"
+        strokeWidth="5"
+        strokeMiterlimit="10"
     />
     <path
-      d="M32 58C32 52.4772 36.4772 48 42 48V78H32V58Z"
-      fill="hsl(var(--accent))"
+        d="M55 39V12.5"
+        stroke="hsl(var(--primary))"
+        strokeWidth="5"
+        strokeMiterlimit="10"
     />
-  </svg>
+    <path
+        d="M55 102.5V76"
+        stroke="hsl(var(--primary))"
+        strokeWidth="5"
+        strokeMiterlimit="10"
+    />
+    <path
+        d="M36.25 57.5H10"
+        stroke="hsl(var(--primary))"
+        strokeWidth="5"
+        strokeMiterlimit="10"
+    />
+    <path
+        d="M100 57.5H73.25"
+        stroke="hsl(var(--primary))"
+        strokeWidth="5"
+        strokeMiterlimit="10"
+    />
+    </svg>
 );
 
 export const BowlIcon = (props: SVGProps<SVGSVGElement>) => (
