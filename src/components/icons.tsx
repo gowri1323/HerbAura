@@ -2,65 +2,28 @@ import type { SVGProps } from 'react';
 
 export const HerbAuraLogo = (props: SVGProps<SVGSVGElement>) => (
   <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 24 24"
+    width="100"
+    height="100"
+    viewBox="0 0 100 100"
     fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
+    xmlns="http://www.w3.org/2000/svg"
     {...props}
   >
-    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" />
-    <path d="M12 16c-3.79 0-7.17-2.13-8.89-5.24" />
-    <path d="M12 8c3.79 0 7.17 2.13 8.89 5.24" />
-    <path d="M15.5 12a3.5 3.5 0 0 0-7 0" />
-    <path d="M12 19.37V22" />
-    <path d="M12 4.63V2" />
-    <path d="M4.63 12H2" />
-    <path d="M19.37 12H22" />
+    <circle cx="50" cy="50" r="48" stroke="hsl(var(--primary))" strokeWidth="4" />
+    <path
+      d="M50 22C43.3726 22 38 27.3726 38 34C38 40.6274 43.3726 46 50 46C56.6274 46 62 40.6274 62 34C62 27.3726 56.6274 22 50 22Z"
+      fill="hsl(var(--primary))"
+    />
+    <path
+      d="M68 58C68 52.4772 63.5228 48 58 48H42C36.4772 48 32 52.4772 32 58V78H44V62C44 60.8954 44.8954 60 46 60H54C55.1046 60 56 60.8954 56 62V78H68V58Z"
+      fill="hsl(var(--primary))"
+    />
+    <path
+      d="M32 58C32 52.4772 36.4772 48 42 48V78H32V58Z"
+      fill="hsl(var(--accent))"
+    />
   </svg>
 );
-
-export const LotusIcon = (props: SVGProps<SVGSVGElement>) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    {...props}
-  >
-    <path d="M8.29 11.29a3.5 3.5 0 1 1 7.42 0" />
-    <path d="M12 21.43V13" />
-    <path d="M12 3a4.91 4.91 0 0 0-4.05 2.05A4.7 4.7 0 0 0 4.09 9.5" />
-    <path d="M19.91 9.5a4.7 4.7 0 0 0-3.86-4.45A4.91 4.91 0 0 0 12 3" />
-    <path d="M4.09 9.5c-.88.29-1.5.76-1.5 1.76 0 1.63 2.24 3.01 5.02 3.49" />
-    <path d="M19.91 9.5c.88.29 1.5.76 1.5 1.76 0 1.63-2.24 3.01-5.02 3.49" />
-  </svg>
-);
-
-export const HerbsIcon = (props: SVGProps<SVGSVGElement>) => (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      {...props}
-    >
-      <path d="M12 22a7 7 0 0 0 7-7h-2a5 5 0 0 1-5 5v2z" />
-      <path d="M12 2h4a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-4V2z" />
-      <path d="M7 15a7 7 0 0 0-7 7h2a5 5 0 0 1 5-5v-2z" />
-      <path d="M12 12a4 4 0 0 0-4-4H2V6a2 2 0 0 1 2-2h2" />
-      <path d="M22 10V8a2 2 0 0 0-2-2h-2" />
-    </svg>
-  );
-  
 
 export const BowlIcon = (props: SVGProps<SVGSVGElement>) => (
   <svg
@@ -73,32 +36,33 @@ export const BowlIcon = (props: SVGProps<SVGSVGElement>) => (
     strokeLinejoin="round"
     {...props}
   >
-    <path d="M12 5c-5.5 0-10 4.5-10 10h20c0-5.5-4.5-10-10-10z" />
-    <path d="M6 15c0-1.66 1.34-3 3-3s3 1.34 3 3" />
+    <path d="M12 2a10 10 0 0 0-8 4.25" />
+    <path d="M12 22a10 10 0 0 0 8-4.25" />
+    <path d="M14.5 17a10 10 0 0 0-5 0" />
+    <path d="M4.25 12a10 10 0 0 0 0 0" />
+    <path d="M19.75 12a10 10 0 0 0 0 0" />
   </svg>
 );
 
 export const MandalaIcon = (props: SVGProps<SVGSVGElement>) => (
-    <svg 
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      {...props}>
-        <circle cx="12" cy="12" r="2"/>
-        <path d="M12 2v2"/>
-        <path d="M12 20v2"/>
-        <path d="m4.93 4.93 1.41 1.41"/>
-        <path d="m17.66 17.66 1.41 1.41"/>
-        <path d="m2 12 h2"/>
-        <path d="m20 12 h2"/>
-        <path d="m4.93 19.07 1.41-1.41"/>
-        <path d="m17.66 6.34 1.41-1.41"/>
-        <path d="M12 6a6 6 0 1 0 6 6"/>
-        <path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/>
-        <path d="M18 12a6 6 0 0 0-6-6"/>
-    </svg>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    {...props}
+  >
+    <path d="M12 12c0-2.3-1.2-4.4-3-5.5" />
+    <path d="M12 12c2.3 0 4.4-1.2 5.5-3" />
+    <path d="M12 12c0 2.3 1.2 4.4 3 5.5" />
+    <path d="M12 12c-2.3 0-4.4 1.2-5.5 3" />
+    <path d="M3 21c-1.1-.9-2-2.3-2-3.8C1 12 5.9 7.1 11.2 7" />
+    <path d="M21 3c1.1.9 2 2.3 2 3.8C23 12 18.1 16.9 12.8 17" />
+    <path d="M3 3c1.1.9 2 2.3 2 3.8C5 12 9.9 16.9 15.2 17" />
+    <path d="M21 21c-1.1-.9-2-2.3-2-3.8C19 12 14.1 7.1 8.8 7" />
+    <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z" />
+  </svg>
 );
